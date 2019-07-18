@@ -1,5 +1,7 @@
 CHAPTER 1
+
 Introduction
+
 Message chat application are one of the popular application for the computer and smartphones. Now a days it is implements in the digital watch like apple watch and other company introduced the digital watch. Using the application we can send text via text message, voice calling, video calling or voice recording via Internet, Message chat application is a simple application developed by using JAVA Programming language. It’s Aims to sharing information between the users. This project in JAVA can successfully operated using Socket programming  and tested practically. The information want to share can be sent to the selected client. This project is implemented TCP and UDP socket programming. A server program creates a specific type of socket that is used to listen for client requests, and then when client request (server socket) to the server, the program creates a new socket through which date exchange will take place between server and client using input and output stream.
 Course Objective
 Message chat application give platform where one user talk to another via text message, voice calling, video calling or voice recording though establishes a connection between two or more system connected over intranet or ad-hoc. Chat application tools finds wide ranging application over a network for communication. Chat application can be used for large scale communication and conferencing in a Campus or an Organization of huge size, thus increasing the standard of co-operation. In additional it converts the complex concept of socket to a user friendly environment. 
@@ -15,6 +17,7 @@ The main issue of message chat application is the privacy of user data and the i
 Main outcome of the project is that message exchanges between client and server via peer to peer connection. This approach which provides a secure Instant message application system which protect user data, information and privacy. The user data or information which is exchanges between the user is secured. Client talk to other server via text message, voice calling, video calling or voice recording though establishes a connection between two or more system connected. The application design provide non-repudiation to assure the received message is from the real sender. . The design of the application provides integrity which assures that the received message has not been modified on the way.
 
 CHAPTER 2
+
 Java Features and OOPs Concepts
 
 2.1 Features
